@@ -1,0 +1,2 @@
+*.log -text -diff
+runtime.diff -whitespace

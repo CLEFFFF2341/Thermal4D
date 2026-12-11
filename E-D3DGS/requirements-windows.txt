@@ -1,0 +1,15 @@
+# Use Python 3.11. Install PyTorch CUDA 12.8 separately before these packages.
+numpy
+scipy
+pillow
+matplotlib
+plyfile
+natsort
+kornia
+tqdm
+opencv-python
+open3d==0.19.0
+lpips==0.1.4
+imageio==2.38.1
+imageio-ffmpeg==0.8.1
+# MMCV is replaced only for loading the repository's inherited Python dict configs.

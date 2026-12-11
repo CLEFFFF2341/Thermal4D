@@ -1,0 +1,3 @@
+# The native Windows runner binds the original receipt and telemetry bytes by SHA-256.
+*.json -text whitespace=cr-at-eol
+*.jsonl -text whitespace=cr-at-eol

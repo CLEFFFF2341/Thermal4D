@@ -1,0 +1,84 @@
+diff --git a/.gitignore b/.gitignore
+index 828d48017ac32f454c823d8171a9ee33090254fa..d1eeb63c3bc91a799539a0a9302139f5bbace505 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -9,6 +9,11 @@ __pycache__/
+ 
+ # Local environments and packaging artifacts
+ .venv/
++.runtime/
++.conda/
++*.pyd
++*.lib
++*.exp
+ venv/
+ env/
+ build/
+diff --git a/render.py b/render.py
+index 91f5a4457190fd7453d99f91f32225417f73eb8f..74fbdb97b5933d7ddb25188e815dab61317cae0c 100755
+--- a/render.py
++++ b/render.py
+@@ -142,9 +142,9 @@ if __name__ == "__main__":
+     args = get_combined_args(parser)
+     print("Rendering " , args.model_path)
+     if args.configs:
+-        import mmcv
++        from utils.python_config import load_python_config
+         from utils.params_utils import merge_hparams
+-        config = mmcv.Config.fromfile(args.configs)
++        config = load_python_config(args.configs)
+         args = merge_hparams(args, config)
+     # Initialize system state (RNG)
+     safe_state(args.quiet)
+diff --git a/train.py b/train.py
+index 11383159848ef4ddcabb94059ef2e003b1238e3c..ca5a519cd7c6f780126e4aee226c1360e6f9c3b6 100755
+--- a/train.py
++++ b/train.py
+@@ -37,7 +37,7 @@ def scene_reconstruction(dataset, opt, hyper, pipe, testing_iterations, saving_i
+ 
+     gaussians.training_setup(opt)
+     if checkpoint:
+-        (model_params, first_iter) = torch.load(checkpoint)
++        (model_params, first_iter) = torch.load(checkpoint, weights_only=False)
+         gaussians.restore(model_params, opt)
+ 
+     bg_color = [1, 1, 1] if dataset.white_background else [0, 0, 0]
+@@ -511,9 +511,9 @@ if __name__ == "__main__":
+     args = parser.parse_args(sys.argv[1:])
+     args.save_iterations.append(args.iterations)
+     if args.configs:
+-        import mmcv
++        from utils.python_config import load_python_config
+         from utils.params_utils import merge_hparams
+-        config = mmcv.Config.fromfile(args.configs)
++        config = load_python_config(args.configs)
+         args = merge_hparams(args, config)
+     print("Optimizing " + args.model_path)
+ 
+diff --git a/utils/extra_utils.py b/utils/extra_utils.py
+index 30e7ed24a37068299163da0f9b76f59610346855..5ad175741081e075abc15116a19736c680495885 100755
+--- a/utils/extra_utils.py
++++ b/utils/extra_utils.py
+@@ -1,7 +1,14 @@
+ 
+ import torch
+ import numpy as np
+-import open3d as o3d
++try:
++    import open3d as o3d
++except ImportError:
++    # The native Open3D core loads before its optional Dash visualization UI.
++    import sys
++    o3d = sys.modules.get('open3d.cpu.pybind')
++    if o3d is None:
++        raise
+ 
+ def o3d_knn(pts, num_knn):
+     indices = []
+@@ -69,4 +76,4 @@ def sample_camera(distances, last_camera_index, min_distance):
+     if len(valid_indices) > 0:
+         return np.random.choice(valid_indices)
+     else:
+-        return np.random.choice(distances.shape[0])
+\ No newline at end of file
++        return np.random.choice(distances.shape[0])

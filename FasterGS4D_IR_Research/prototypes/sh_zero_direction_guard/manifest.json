@@ -1,0 +1,53 @@
+{
+  "schema": "sh_zero_direction_guard.staged_draft.v1",
+  "installed": false,
+  "files": [
+    {
+      "source": "E:/ThermalGS/FasterGS4D_IR_Research/prototypes/sh_zero_direction_guard/SHVisibilityGuard.py",
+      "target": "E:/ThermalGS/FasterGS4D_IR_Research/src/Methods/FasterGS4D/SHVisibilityGuard.py",
+      "sha256": "19c66647da63b622fdd58ac0596bb101745d1174a3b622c944a8da5eb894e2ec",
+      "target_exists": false,
+      "target_before_sha256": null
+    },
+    {
+      "source": "E:/ThermalGS/FasterGS4D_IR_Research/prototypes/sh_zero_direction_guard/Renderer.py",
+      "target": "E:/ThermalGS/FasterGS4D_IR_Research/src/Methods/FasterGS4D/Renderer.py",
+      "sha256": "5c2d9d22735d204f795c8db6fd8f4cd55b11c831b90c38e615db0728c63944e9",
+      "target_exists": true,
+      "target_before_sha256": "3453a5b7d0008eeaa14be2b7db5f34f576994120542439176653ba08e5d0ab1c"
+    }
+  ],
+  "preserved_strict_functions": {
+    "E:/ThermalGS/FasterGS4D_IR_Research/src/Methods/FasterGS4D/ConditionalSH.py": "a25390f4a9dd97dfb42f3026fd127d5b9555afb3df949e261c1842ef136da0da",
+    "E:/ThermalGS/FasterGS4D_IR_Research/src/Methods/FasterGS4D/SHRendering.py": "81d273ceb1de652ae91e773d10d3c7274b88bb495f6c3b5936bb168292fbf0d8"
+  },
+  "native_sha256": "a6f3241896769cee804dcdcac7b87c08a7cd75f1e2410fd389e28ef8263ff042",
+  "visibility_evidence": {
+    "path": "E:/ThermalGS/FasterGS4D_IR_Research/reports/sh_direction_visibility_attempt1/result.json",
+    "sha256": "13dbbcb0c2224bf42734dc7d228e310ea4e776c37e5201bb37b4f957380e15c1",
+    "scope": "Existing fixed-capture SH0 visibility evidence, not this staged guard or SH4 image equivalence"
+  },
+  "design": {
+    "path": "E:/ThermalGS/FasterGS4D_IR_Research/prototypes/sh_zero_direction_guard/REPAIR_DESIGN_zh.md",
+    "sha256": "d8cbb6ee8f288c61d173d6186386279c8b724912abf51daa5ca57c04d3bd5a16"
+  },
+  "cpu_check": {
+    "script": "E:/ThermalGS/FasterGS4D_IR_Research/prototypes/sh_zero_direction_guard/check_cpu.py",
+    "script_sha256": "3ae1b0681eff453eddf00eff30e8953fc04ee053a2a08308591b379f1580b534",
+    "result": "E:/ThermalGS/FasterGS4D_IR_Research/prototypes/sh_zero_direction_guard/cpu_check_attempt1.json",
+    "result_sha256": "740e89328a6c97b6810ca994ccb78e67aa6fe490f0c39d7da9783f18a4fb4183",
+    "actual_exit_code": 0,
+    "exec_chunk_id": "23f1a7",
+    "checks": 16,
+    "torch_imported": true,
+    "cuda_initialized": false,
+    "native_backend_imported": false,
+    "scope": "Synthetic CPU routing and gradients with fake tile proof; not native visibility, Adam, or image equivalence"
+  },
+  "policy_default": "strict",
+  "opt_in_policy": "native_culled_exact_zero",
+  "native_and_sh0_identity_preserved": true,
+  "production_all_invalid_policy": "Fail before native probe; all-empty native scenes remain outside scope",
+  "new_gpu_validation_performed": false,
+  "formal_training_restart_authorized_by_this_manifest": false
+}

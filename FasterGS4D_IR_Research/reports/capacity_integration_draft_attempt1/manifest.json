@@ -1,0 +1,50 @@
+{
+  "schema": "capacity.integration_draft.v1",
+  "syntax_passed": true,
+  "installed": false,
+  "gpu_or_training_run": false,
+  "source_bindings": {
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\src\\Methods\\FasterGS4D\\Model.py": "a516d0de3959199795dfdfad119ec03edcf8eddff7143a7806d8840119133c51",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\src\\Methods\\FasterGS4D\\Trainer.py": "c74ed5fef4f33139a6e2cae285c6c6067e2edb8716defd34bb5008dd0d4f0acb",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\prototypes\\CapacityTraining.py": "2eace6bb975a3ec1a85c71aa597ebdc0b3e068c4c885c9d9e67ff24447057f4d",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\prototypes\\capacity_native_ops.py": "5bc8418cdd4dbb261bfa8fc3080fb59dc922d2c81ed986aff4a12e142791d4da",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\prototypes\\capacity_sampling.py": "74506631f0a9261750bea677c7a88e34e9877f5740f0a3f80fa73d773aebdf53",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\prototypes\\prepare_capacity_integration.py": "06a58103e99749b8ed5a6bed5c3594f0b227ec1b0b8016dc7133d28e8a97c382",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\PROTOCOL_12_CAPACITY_TRAINING.md": "e047186c2a467491559f4b89ba1c1a73b7b616eb3080ac9116bf1de853cc6c94"
+  },
+  "targets": {
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\src\\Methods\\FasterGS4D\\Model.py": {
+      "staged": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_integration_draft_attempt1\\Model.py",
+      "sha256": "020a2edcb70948dd1fc8394e1c91aa119580190d5ad170937b1f79c27066d140",
+      "original_sha256": "a516d0de3959199795dfdfad119ec03edcf8eddff7143a7806d8840119133c51"
+    },
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\src\\Methods\\FasterGS4D\\Trainer.py": {
+      "staged": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_integration_draft_attempt1\\Trainer.py",
+      "sha256": "3b890a929716f780c1d38ada8fd1e65d9b6a4f1d32b7aa11452d3359559157ac",
+      "original_sha256": "c74ed5fef4f33139a6e2cae285c6c6067e2edb8716defd34bb5008dd0d4f0acb"
+    },
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\src\\Methods\\FasterGS4D\\CapacityTraining.py": {
+      "staged": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_integration_draft_attempt1\\CapacityTraining.py",
+      "sha256": "2eace6bb975a3ec1a85c71aa597ebdc0b3e068c4c885c9d9e67ff24447057f4d",
+      "original_sha256": null
+    },
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\src\\Methods\\FasterGS4D\\CapacityOps.py": {
+      "staged": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_integration_draft_attempt1\\CapacityOps.py",
+      "sha256": "5bc8418cdd4dbb261bfa8fc3080fb59dc922d2c81ed986aff4a12e142791d4da",
+      "original_sha256": null
+    },
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\src\\Methods\\FasterGS4D\\CapacitySampling.py": {
+      "staged": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_integration_draft_attempt1\\CapacitySampling.py",
+      "sha256": "74506631f0a9261750bea677c7a88e34e9877f5740f0a3f80fa73d773aebdf53",
+      "original_sha256": null
+    }
+  },
+  "remaining": [
+    "complete Phase11",
+    "fixed synthetic GPU check",
+    "install and native lifecycle checks",
+    "launch/receipt integration",
+    "12 configs and frozen quality checker",
+    "full source/input bindings"
+  ]
+}

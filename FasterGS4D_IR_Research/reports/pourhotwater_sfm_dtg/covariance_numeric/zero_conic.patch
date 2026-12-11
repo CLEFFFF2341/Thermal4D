@@ -1,0 +1,15 @@
+diff --git a/cuda_rasterizer/backward.cu b/cuda_rasterizer/backward.cu
+--- a/cuda_rasterizer/backward.cu
++++ b/cuda_rasterizer/backward.cu
+@@ -163,6 +163,11 @@ __global__ void computeCov2DCUDA(int P,
+ 	// intermediate forward results needed in the backward.
+ 	float3 mean = means[idx];
+ 	float3 dL_dconic = { dL_dconics[4 * idx], dL_dconics[4 * idx + 1], dL_dconics[4 * idx + 3] };
++	// A zero conic adjoint contributes exactly zero to both pre-zeroed outputs.
++	// Avoid evaluating large covariance products that would multiply this zero.
++	if (dL_dconic.x == 0.0f && dL_dconic.y == 0.0f && dL_dconic.z == 0.0f)
++		return;
++
+ 	float3 t = transformPoint4x3(mean, view_matrix);
+ 	
+ 	const float limx = 1.3f * tan_fovx;

@@ -1,0 +1,20 @@
+artifacts/**/final.pt filter=lfs diff=lfs merge=lfs -text
+artifacts/conditional_shape_audit/**/*.npy filter=lfs diff=lfs merge=lfs -text
+artifacts/sh_direction_forward/**/*.npz filter=lfs diff=lfs merge=lfs -text
+artifacts/sh_training_lifecycle/**/*.resume filter=lfs diff=lfs merge=lfs -text
+reports/sh_report_renderer_cpu/**/metrics.svg -whitespace
+reports/sh_direction_failure_capture_attempt1/failed_call.pt filter=lfs diff=lfs merge=lfs -text
+reports/sh_zero_guard_gpu_attempt1/*.pt filter=lfs diff=lfs merge=lfs -text
+reports/sh_guard_preprocess_attempt1/*.pt filter=lfs diff=lfs merge=lfs -text
+reports/sh_guard_preprocess_worker_cpu_smoke_attempt1/worker_snapshot.py -whitespace
+reports/sh_guard_native_precision_attempt1/*.pt filter=lfs diff=lfs merge=lfs -text
+.runtime/sh_guard_trainer/sh_guard_trainer_c_attempt1/**/*.resume filter=lfs diff=lfs merge=lfs -text
+.runtime/sh_guard_trainer/sh_guard_trainer_c_attempt1/**/*.pt filter=lfs diff=lfs merge=lfs -text
+artifacts/shg_training_recovery/val_shg_conditional_rgb_s0/attempt1/recovery_00015000.resume filter=lfs diff=lfs merge=lfs -text
+artifacts/ir_pair_motion/**/block_*.zip filter=lfs diff=lfs merge=lfs -text
+artifacts/gaussian_ir_consensus/**/*.npz filter=lfs diff=lfs merge=lfs -text
+artifacts/gaussian_center_update/**/*.npz filter=lfs diff=lfs merge=lfs -text
+artifacts/center_mixture/**/*.npz filter=lfs diff=lfs merge=lfs -text
+artifacts/rgb_thermal_alternation/**/*.npz filter=lfs diff=lfs merge=lfs -text
+artifacts/registered_ir_structure/**/*.npz filter=lfs diff=lfs merge=lfs -text
+artifacts/native_rgb_polish/**/*.npz filter=lfs diff=lfs merge=lfs -text

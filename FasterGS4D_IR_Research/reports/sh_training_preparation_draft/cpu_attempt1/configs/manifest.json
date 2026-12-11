@@ -1,0 +1,177 @@
+{
+  "schema": "sh.config_drafts.v1",
+  "configs": [
+    {
+      "name": "val_sh_native_ir_s0",
+      "seed": 0,
+      "arm": "native_ir",
+      "rgb_sh_mode": "native",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_training_preparation_draft\\cpu_attempt1\\configs\\val_sh_native_ir_s0.yaml",
+      "sha256": "5c5cf4abcaffedaa30471d7d29a58ccceffa1fc45578c5c5a504401dbc21ea23",
+      "bytes": 3027,
+      "template_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s0.yaml",
+      "template_sha256": "3cfbe4bff182ea8a94da8cea9aa0a41582f2c5762d73eacbe001468642ec5ba9"
+    },
+    {
+      "name": "val_sh_raw_bridge_rgb_s0",
+      "seed": 0,
+      "arm": "raw_bridge_rgb",
+      "rgb_sh_mode": "raw_bridge",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_training_preparation_draft\\cpu_attempt1\\configs\\val_sh_raw_bridge_rgb_s0.yaml",
+      "sha256": "712b018ab4efa6778d8a7651343f9ef6cf9c480aaae10cf9740bdbe15deaa295",
+      "bytes": 3036,
+      "template_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s0.yaml",
+      "template_sha256": "3cfbe4bff182ea8a94da8cea9aa0a41582f2c5762d73eacbe001468642ec5ba9"
+    },
+    {
+      "name": "val_sh_raw_bridge_ir_s0",
+      "seed": 0,
+      "arm": "raw_bridge_ir",
+      "rgb_sh_mode": "raw_bridge",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_training_preparation_draft\\cpu_attempt1\\configs\\val_sh_raw_bridge_ir_s0.yaml",
+      "sha256": "bf917f67dbc6a5e7cc392fd4694fc618fdd2a4d800efc4c290e7b5ca5a4e2034",
+      "bytes": 3035,
+      "template_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s0.yaml",
+      "template_sha256": "3cfbe4bff182ea8a94da8cea9aa0a41582f2c5762d73eacbe001468642ec5ba9"
+    },
+    {
+      "name": "val_sh_raw_bridge_wrongtime_s0",
+      "seed": 0,
+      "arm": "raw_bridge_wrongtime",
+      "rgb_sh_mode": "raw_bridge",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_training_preparation_draft\\cpu_attempt1\\configs\\val_sh_raw_bridge_wrongtime_s0.yaml",
+      "sha256": "138780ddeea395b590463af8ba32d68c8b73e90dc97d690ac0c4e52306aff670",
+      "bytes": 3052,
+      "template_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s0.yaml",
+      "template_sha256": "3cfbe4bff182ea8a94da8cea9aa0a41582f2c5762d73eacbe001468642ec5ba9"
+    },
+    {
+      "name": "val_sh_conditional_rgb_s0",
+      "seed": 0,
+      "arm": "conditional_rgb",
+      "rgb_sh_mode": "conditional",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_training_preparation_draft\\cpu_attempt1\\configs\\val_sh_conditional_rgb_s0.yaml",
+      "sha256": "9ff8074ab64726d5d0a2f4ca20659595c606533817323057460e2d52d931a219",
+      "bytes": 3038,
+      "template_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s0.yaml",
+      "template_sha256": "3cfbe4bff182ea8a94da8cea9aa0a41582f2c5762d73eacbe001468642ec5ba9"
+    },
+    {
+      "name": "val_sh_conditional_ir_s0",
+      "seed": 0,
+      "arm": "conditional_ir",
+      "rgb_sh_mode": "conditional",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_training_preparation_draft\\cpu_attempt1\\configs\\val_sh_conditional_ir_s0.yaml",
+      "sha256": "e4d246b4377d64ccc96c631d52440cb67cdc47b864fb4d45ebed35305ad05e34",
+      "bytes": 3037,
+      "template_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s0.yaml",
+      "template_sha256": "3cfbe4bff182ea8a94da8cea9aa0a41582f2c5762d73eacbe001468642ec5ba9"
+    },
+    {
+      "name": "val_sh_conditional_wrongtime_s0",
+      "seed": 0,
+      "arm": "conditional_wrongtime",
+      "rgb_sh_mode": "conditional",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_training_preparation_draft\\cpu_attempt1\\configs\\val_sh_conditional_wrongtime_s0.yaml",
+      "sha256": "05d0d69d3b71582fadb36cc2897d04846ae1e814ddad97fce464dcab06f6e678",
+      "bytes": 3054,
+      "template_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s0.yaml",
+      "template_sha256": "3cfbe4bff182ea8a94da8cea9aa0a41582f2c5762d73eacbe001468642ec5ba9"
+    },
+    {
+      "name": "val_sh_native_ir_s1",
+      "seed": 1,
+      "arm": "native_ir",
+      "rgb_sh_mode": "native",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_training_preparation_draft\\cpu_attempt1\\configs\\val_sh_native_ir_s1.yaml",
+      "sha256": "2bd0b2a6fe7f98a63d2521aa10b2d5996615bfe33d0aa02f37093c570dc9075b",
+      "bytes": 3027,
+      "template_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s1.yaml",
+      "template_sha256": "1e1dbf2db22799218de2551ad6016de26b8769380755a88b321b5898ea9c99b9"
+    },
+    {
+      "name": "val_sh_raw_bridge_rgb_s1",
+      "seed": 1,
+      "arm": "raw_bridge_rgb",
+      "rgb_sh_mode": "raw_bridge",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_training_preparation_draft\\cpu_attempt1\\configs\\val_sh_raw_bridge_rgb_s1.yaml",
+      "sha256": "25ab00c3beac5d5747bdeb43ac239799bd66e8e380c9e411ec11be39512a68e4",
+      "bytes": 3036,
+      "template_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s1.yaml",
+      "template_sha256": "1e1dbf2db22799218de2551ad6016de26b8769380755a88b321b5898ea9c99b9"
+    },
+    {
+      "name": "val_sh_raw_bridge_ir_s1",
+      "seed": 1,
+      "arm": "raw_bridge_ir",
+      "rgb_sh_mode": "raw_bridge",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_training_preparation_draft\\cpu_attempt1\\configs\\val_sh_raw_bridge_ir_s1.yaml",
+      "sha256": "771752e4d81caeed7e6d1a3644c6d0de1220d2338a5ceba75fbd7211c1be5b62",
+      "bytes": 3035,
+      "template_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s1.yaml",
+      "template_sha256": "1e1dbf2db22799218de2551ad6016de26b8769380755a88b321b5898ea9c99b9"
+    },
+    {
+      "name": "val_sh_raw_bridge_wrongtime_s1",
+      "seed": 1,
+      "arm": "raw_bridge_wrongtime",
+      "rgb_sh_mode": "raw_bridge",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_training_preparation_draft\\cpu_attempt1\\configs\\val_sh_raw_bridge_wrongtime_s1.yaml",
+      "sha256": "6cc7b59a5f4a91d824598d67100b5cd29b3573896e83bf510889a1676ca43778",
+      "bytes": 3052,
+      "template_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s1.yaml",
+      "template_sha256": "1e1dbf2db22799218de2551ad6016de26b8769380755a88b321b5898ea9c99b9"
+    },
+    {
+      "name": "val_sh_conditional_rgb_s1",
+      "seed": 1,
+      "arm": "conditional_rgb",
+      "rgb_sh_mode": "conditional",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_training_preparation_draft\\cpu_attempt1\\configs\\val_sh_conditional_rgb_s1.yaml",
+      "sha256": "d79225551be2443c934592a10f954217243279c4841441c38c0818b0cdf6b604",
+      "bytes": 3038,
+      "template_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s1.yaml",
+      "template_sha256": "1e1dbf2db22799218de2551ad6016de26b8769380755a88b321b5898ea9c99b9"
+    },
+    {
+      "name": "val_sh_conditional_ir_s1",
+      "seed": 1,
+      "arm": "conditional_ir",
+      "rgb_sh_mode": "conditional",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_training_preparation_draft\\cpu_attempt1\\configs\\val_sh_conditional_ir_s1.yaml",
+      "sha256": "9ccc8f353fa79c287960257242d5aacb85955710f88004db1743e1763f95be55",
+      "bytes": 3037,
+      "template_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s1.yaml",
+      "template_sha256": "1e1dbf2db22799218de2551ad6016de26b8769380755a88b321b5898ea9c99b9"
+    },
+    {
+      "name": "val_sh_conditional_wrongtime_s1",
+      "seed": 1,
+      "arm": "conditional_wrongtime",
+      "rgb_sh_mode": "conditional",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_training_preparation_draft\\cpu_attempt1\\configs\\val_sh_conditional_wrongtime_s1.yaml",
+      "sha256": "720de16aebe6469ae4331b17b38a0ae720be933d761adc48504ea9ab12354923",
+      "bytes": 3054,
+      "template_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s1.yaml",
+      "template_sha256": "1e1dbf2db22799218de2551ad6016de26b8769380755a88b321b5898ea9c99b9"
+    }
+  ],
+  "source_sha256_before": {
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\prototypes\\prepare_sh_configs.py": "61625f1d3d28b28a5ed479dc84143533cb9d27cb9825d6055653b97c4b05b7e7",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\CONDITIONAL_SH_TRAINING_PROTOCOL_DRAFT.md": "38902f360dc14660344e687fb96c5321f50b255e1ab425aaf8e5feb502996dee",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\src\\Methods\\FasterGS4D\\Trainer.py": "3b890a929716f780c1d38ada8fd1e65d9b6a4f1d32b7aa11452d3359559157ac",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s0.yaml": "3cfbe4bff182ea8a94da8cea9aa0a41582f2c5762d73eacbe001468642ec5ba9",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s1.yaml": "1e1dbf2db22799218de2551ad6016de26b8769380755a88b321b5898ea9c99b9"
+  },
+  "source_sha256_after": {
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\prototypes\\prepare_sh_configs.py": "61625f1d3d28b28a5ed479dc84143533cb9d27cb9825d6055653b97c4b05b7e7",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\CONDITIONAL_SH_TRAINING_PROTOCOL_DRAFT.md": "38902f360dc14660344e687fb96c5321f50b255e1ab425aaf8e5feb502996dee",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\src\\Methods\\FasterGS4D\\Trainer.py": "3b890a929716f780c1d38ada8fd1e65d9b6a4f1d32b7aa11452d3359559157ac",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s0.yaml": "3cfbe4bff182ea8a94da8cea9aa0a41582f2c5762d73eacbe001468642ec5ba9",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s1.yaml": "1e1dbf2db22799218de2551ad6016de26b8769380755a88b321b5898ea9c99b9"
+  },
+  "installed": false,
+  "training_eligible": false,
+  "actual_training_runs": 0,
+  "scope": "Draft bytes only; Protocol13/launch and full provenance gates remain separate"
+}

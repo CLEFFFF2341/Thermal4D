@@ -1,0 +1,44 @@
+{
+  "schema": "sh_training_integration.staged_draft.v1",
+  "installed": false,
+  "files": [
+    {
+      "source": "E:\\ThermalGS\\FasterGS4D_IR_Research\\prototypes\\sh_training_integration\\ConditionalSH.py",
+      "target": "E:\\ThermalGS\\FasterGS4D_IR_Research\\src\\Methods\\FasterGS4D\\ConditionalSH.py",
+      "sha256": "a25390f4a9dd97dfb42f3026fd127d5b9555afb3df949e261c1842ef136da0da",
+      "bytes": 8806,
+      "target_exists": false,
+      "target_before_sha256": null
+    },
+    {
+      "source": "E:\\ThermalGS\\FasterGS4D_IR_Research\\prototypes\\sh_training_integration\\SHRendering.py",
+      "target": "E:\\ThermalGS\\FasterGS4D_IR_Research\\src\\Methods\\FasterGS4D\\SHRendering.py",
+      "sha256": "81d273ceb1de652ae91e773d10d3c7274b88bb495f6c3b5936bb168292fbf0d8",
+      "bytes": 2171,
+      "target_exists": false,
+      "target_before_sha256": null
+    },
+    {
+      "source": "E:\\ThermalGS\\FasterGS4D_IR_Research\\prototypes\\sh_training_integration\\Renderer.py",
+      "target": "E:\\ThermalGS\\FasterGS4D_IR_Research\\src\\Methods\\FasterGS4D\\Renderer.py",
+      "sha256": "3453a5b7d0008eeaa14be2b7db5f34f576994120542439176653ba08e5d0ab1c",
+      "bytes": 7359,
+      "target_exists": true,
+      "target_before_sha256": "70a6bde58169c2c2221b49d4865b02fce91d787fbac4c630f1bb827b358e729c"
+    }
+  ],
+  "original_bindings": {
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\src\\Methods\\FasterGS4D\\Renderer.py": "70a6bde58169c2c2221b49d4865b02fce91d787fbac4c630f1bb827b358e729c",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\prototypes\\conditional_sh.py": "a25390f4a9dd97dfb42f3026fd127d5b9555afb3df949e261c1842ef136da0da"
+  },
+  "mode_default": "native",
+  "modes": [
+    "native",
+    "raw_bridge",
+    "conditional"
+  ],
+  "sh0_policy": "Return original sh0 and full attached original shrest without prototype/DC roundtrip",
+  "higher_order_policy": "Bridge SH4/9/16 via frozen prototype, empty rest, native active1",
+  "thermal_policy": "Original DC/dynamic basis/detached rest path",
+  "validation_scope": "Static AST and byte-copy checks only; no installation, imports, GPU, model loading, or training"
+}

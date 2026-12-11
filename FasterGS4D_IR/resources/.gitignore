@@ -1,0 +1,5 @@
+!*
+# Pinned local research checkouts; see reports/thermal_v2/dtg_reference_protocol.md.
+/DTG_reference/
+/GS3D_rasterizer_reference/
+/CoTracker_reference/

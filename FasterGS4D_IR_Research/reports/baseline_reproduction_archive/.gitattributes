@@ -1,0 +1,4 @@
+**/*.json -text
+dtg/results.json whitespace=cr-at-eol
+aligned/comparison.json whitespace=cr-at-eol
+**/*.patch -text -whitespace

@@ -1,0 +1,43 @@
+{
+  "schema": "sh_training.report.v1",
+  "synthetic": true,
+  "seed": 1,
+  "decision_status": "rejected",
+  "decision_path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_report_renderer_cpu\\attempt1\\SYNTHETIC_seed1_decision.json",
+  "decision_sha256": "972244f7e204d595dbae94975331cb068486bb88138acaf9cc1a1d9afe22ce7c",
+  "checker_sha256": "e4d9db5b7fcf629d621118567ed70d09ab30e17bd0eb2265006c0452d77f5eb1",
+  "metadata_sha256": "e8ea4f2a4046b7dbf70d6e2a1c5be54a1e17c56357292a9cce7d8c5bb594d98a",
+  "gates_recomputed": false,
+  "new_quality_thresholds": false,
+  "source_sha256_before": {
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_report_renderer_cpu\\attempt1\\SYNTHETIC_seed1_decision.json": "972244f7e204d595dbae94975331cb068486bb88138acaf9cc1a1d9afe22ce7c",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\analysis_scripts\\report_sh_training.py": "e867e2a0ea7aca463c2db44b3384c27a617d72b6b3ea359c81fcced6a588fab5"
+  },
+  "source_sha256_after": {
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_report_renderer_cpu\\attempt1\\SYNTHETIC_seed1_decision.json": "972244f7e204d595dbae94975331cb068486bb88138acaf9cc1a1d9afe22ce7c",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\analysis_scripts\\report_sh_training.py": "e867e2a0ea7aca463c2db44b3384c27a617d72b6b3ea359c81fcced6a588fab5"
+  },
+  "matplotlib_version": "3.11.2",
+  "artifacts": [
+    {
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_report_renderer_cpu\\attempt1\\SYNTHETIC_seed1_report\\decision_source.json",
+      "bytes": 66344,
+      "sha256": "972244f7e204d595dbae94975331cb068486bb88138acaf9cc1a1d9afe22ce7c"
+    },
+    {
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_report_renderer_cpu\\attempt1\\SYNTHETIC_seed1_report\\metrics.png",
+      "bytes": 218310,
+      "sha256": "ee8cd9b27d0d28f4813eb6f5290cc79efe308b8ea2d339d244f08a50c4d230a2"
+    },
+    {
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_report_renderer_cpu\\attempt1\\SYNTHETIC_seed1_report\\metrics.svg",
+      "bytes": 57259,
+      "sha256": "ac351856b5f6f66940305eb129695a0106f8615c56fe6c77409fac8d31185a9b"
+    },
+    {
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\sh_report_renderer_cpu\\attempt1\\SYNTHETIC_seed1_report\\report.md",
+      "bytes": 15748,
+      "sha256": "8fad1086e9d33c44c786749b00e3d4f3c2ee3f39cf110f760260706edb59725f"
+    }
+  ]
+}

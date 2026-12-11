@@ -1,0 +1,8 @@
+{
+  "archive_commit": "ad71b58c20bffa4ea2b30a4f09f53d3ab9207e6b",
+  "baseline": "cc380cd03fd4b290baa74f2acb0a2a2e4470862f",
+  "archive_sha256": "ae2ea7228245aafeab7a76ac25090eecc44e52ba1e44bd373b182ced1cdea935",
+  "verified_files": 20,
+  "all_match_git_blobs": true,
+  "contains_training_weights": false
+}

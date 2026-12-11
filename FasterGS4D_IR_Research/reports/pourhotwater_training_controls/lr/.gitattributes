@@ -1,0 +1,4 @@
+final.pt filter=lfs diff=lfs merge=lfs -text
+native_rgb.zip filter=lfs diff=lfs merge=lfs -text
+*.yaml whitespace=cr-at-eol
+*.json whitespace=cr-at-eol

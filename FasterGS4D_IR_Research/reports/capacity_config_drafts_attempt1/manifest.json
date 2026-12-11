@@ -1,0 +1,103 @@
+{
+  "schema": "capacity.config_drafts.v1",
+  "configs": [
+    {
+      "name": "val_capacity_screen_s0",
+      "seed": 0,
+      "arm": "screen",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_config_drafts_attempt1\\val_capacity_screen_s0.yaml",
+      "sha256": "f336bb52fbe4c71c40724eb0857939490f6e91c3ff4066ed45cbf162397ccffa"
+    },
+    {
+      "name": "val_capacity_error_s0",
+      "seed": 0,
+      "arm": "error",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_config_drafts_attempt1\\val_capacity_error_s0.yaml",
+      "sha256": "df7e5fbb88255fbe537cf24ec891ed7606cd732b6d7f5acd3c68d0da2d74d71b"
+    },
+    {
+      "name": "val_capacity_dark_s0",
+      "seed": 0,
+      "arm": "dark",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_config_drafts_attempt1\\val_capacity_dark_s0.yaml",
+      "sha256": "178e1afb4e5a165d13ee4acb608be671c91aee6d5a28f8070cfd33e3c5b8dd82"
+    },
+    {
+      "name": "val_capacity_rgb_s0",
+      "seed": 0,
+      "arm": "rgb",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_config_drafts_attempt1\\val_capacity_rgb_s0.yaml",
+      "sha256": "d8c1c5fc4cd8069fcc192b4085ba6df79ada48919e3b95b89ae25ece9b0883ef"
+    },
+    {
+      "name": "val_capacity_wrong_s0",
+      "seed": 0,
+      "arm": "wrong",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_config_drafts_attempt1\\val_capacity_wrong_s0.yaml",
+      "sha256": "c3c13b5742d12e05768e04f629d7c9747b694d90fdd236d2061918653ca24e9f"
+    },
+    {
+      "name": "val_capacity_ir_s0",
+      "seed": 0,
+      "arm": "ir",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_config_drafts_attempt1\\val_capacity_ir_s0.yaml",
+      "sha256": "0356ed353623d34bc6ad01e29684864abe744d34afcaef5005be624a453ed22a"
+    },
+    {
+      "name": "val_capacity_screen_s1",
+      "seed": 1,
+      "arm": "screen",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_config_drafts_attempt1\\val_capacity_screen_s1.yaml",
+      "sha256": "0790de25e97b9d55e30b34824bcecbc71f8fd7eb8baa88a97362c42a9ce6c0bb"
+    },
+    {
+      "name": "val_capacity_error_s1",
+      "seed": 1,
+      "arm": "error",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_config_drafts_attempt1\\val_capacity_error_s1.yaml",
+      "sha256": "9a2d652f75d17a0d3c8ef51e2b413883b603b7eccfd772630e40062f8d6ae0b2"
+    },
+    {
+      "name": "val_capacity_dark_s1",
+      "seed": 1,
+      "arm": "dark",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_config_drafts_attempt1\\val_capacity_dark_s1.yaml",
+      "sha256": "e31dda6410f551a593dc554d86307a01bd40f15855c795fac563ef41afaa530e"
+    },
+    {
+      "name": "val_capacity_rgb_s1",
+      "seed": 1,
+      "arm": "rgb",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_config_drafts_attempt1\\val_capacity_rgb_s1.yaml",
+      "sha256": "520ab451114e1f04fe5578b186b0a17ef5341d58edbdfb1aaa42c0ba7ed5efbf"
+    },
+    {
+      "name": "val_capacity_wrong_s1",
+      "seed": 1,
+      "arm": "wrong",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_config_drafts_attempt1\\val_capacity_wrong_s1.yaml",
+      "sha256": "773c1187bf8bc07340f893b81201f5fc4f2161141dd3672465e2be2b1eaec083"
+    },
+    {
+      "name": "val_capacity_ir_s1",
+      "seed": 1,
+      "arm": "ir",
+      "path": "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_config_drafts_attempt1\\val_capacity_ir_s1.yaml",
+      "sha256": "2ea0f851d1d1b00384de647ab8b83fd01d4b1b2c4ece23214cbc7bbbc3e74099"
+    }
+  ],
+  "bindings": {
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\PROTOCOL_12_CAPACITY_TRAINING.md": "e047186c2a467491559f4b89ba1c1a73b7b616eb3080ac9116bf1de853cc6c94",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\prototypes\\prepare_capacity_configs.py": "1f94e545a04123fe407d6439e0a60aff49f5941fae92d012973fd9383978717a",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s0.yaml": "3cfbe4bff182ea8a94da8cea9aa0a41582f2c5762d73eacbe001468642ec5ba9",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\configs\\val_ir_s1.yaml": "1e1dbf2db22799218de2551ad6016de26b8769380755a88b321b5898ea9c99b9",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_budget_cpu_attempt1\\schedule.json": "adf15461c924837b1226339b498e563e7e77f3863fb35e4cf2d4b28ba9a24fbc",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_sampling_cpu_attempt1\\seed0.json": "6a1b9af8cbf4179bb2d4aca31cec3b940d348e26e0388f579e4313b71c4c5ef9",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\reports\\capacity_sampling_cpu_attempt1\\seed1.json": "d2d9cf84b3ad63e19438c07987f819f54cf2ba444dc56038e3635af70aa511f3",
+    "E:\\ThermalGS\\FasterGS4D_IR_Research\\deployment\\prepare_moment_training.py": "b8af3e2d6fca7321d6b8fe2ba43108b95860cd8740db30e3e3e0810f4007695e"
+  },
+  "installed": false,
+  "training_eligible": false,
+  "actual_training_runs": 0,
+  "scope": "configuration bytes only; native implementation and lifecycle gate not complete"
+}

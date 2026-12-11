@@ -1,0 +1,54 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local environments and packaging artifacts
+.venv/
+.runtime/
+.conda/
+*.pyd
+*.lib
+*.exp
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Training data and outputs
+data/
+dataset/
+datasets/
+output/
+outputs/
+logs/
+runs/
+wandb/
+
+# Checkpoints, rendered assets, and large experiment artifacts
+*.pth
+*.pt
+*.ckpt
+*.ply
+*.npz
+events.out.tfevents*
+render_time.txt
+results*.json
+per_view*.json
+
+# Native extension build products
+*.so
+*.o
+*.ninja_deps
+*.ninja_log
+build.ninja
